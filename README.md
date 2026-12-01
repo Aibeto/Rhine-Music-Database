@@ -1,3 +1,5 @@
+> 本仓库已停止更新，迁移至 https://github.com/Rhine-Music-Database/Rhine-Music-Database-Flutter
+
 # RHINE MUSIC DATABASE
 
 **基于莱茵生命终端的音乐面板**
